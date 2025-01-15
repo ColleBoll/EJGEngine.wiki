@@ -6,6 +6,8 @@ Only [Maven](https://maven.apache.org/) compile is supported right now. Gradle w
 
 <br><br>
 
+
+
 # Download Dependencies
 ## Java
 Java is a *class-based/object-oriented* programming language. EJGEngine is written in Java and if you are planning to use the engine, you will write with Java to.<br>
@@ -29,7 +31,29 @@ Download IntelliJ [here](https://www.jetbrains.com/idea/download/).<br>
 Download Eclipse [here](https://www.eclipse.org/downloads/packages/).<br><br><br>
 
 
-# Make your first game - IntelliJ & Maven
-There are a lot of ways to create your first game using EJGEngine. But we provide a easy option with maven. This tutorial will only cover the creation of a **Maven** project using **IntelliJ IDEA**.<br><br>
 
-## Creating a project
+# Make your first game - IntelliJ & Maven
+There are a lot of ways to create your first game using EJGEngine. But we provide a easy option with maven. This tutorial will only cover the creation of a **Maven** project using **IntelliJ IDEA**.<br>
+
+> [!WARNING]
+> Make sure that you have installed Java correctly.<br>
+> Open **Terminal** en write `java -version`.<br>
+> If the output is: Java version 17 or higher you are good!
+
+<br>
+
+## Creating a Java project
+1. Open **IntelliJ IDEA** on your computer.
+2. Click on **New Project**.
+3. Enter a name for your project like `TestGame` or `EGJEngineProject`.
+> [!NOTE]
+> Use capital letters on the start of your project name!
+4. Choose a **Location** to store your project.
+5. Make sure that **Language** is set to `Java` and **Build system** set to `Maven`.
+6. By **JDK** you can choose the Java version you have installed.<br>
+
+7. At **Advanced Settings** > **GroupId** you can do `me.<my-name-here>` example `me.collebol`.
+8. Click on **Create**. And you have created your Java project!<br><br>
+
+
+## Adding EJGEngine to your project
