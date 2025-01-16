@@ -57,3 +57,46 @@ There are a lot of ways to create your first game using EJGEngine. But we provid
 
 
 ## Adding EJGEngine to your project
+
+> [!WARNING]
+> EJGEngine is currently in development. Dependencies are only available through GitHub Packages, and you will need a Personal Access Token (PAT) to use them. For more information on how to set up and use a PAT, please refer to the [Setup PAT]().<br>
+> Add your GitHub token to your `settings.xml` in your `~/.m2/` folder:
+> ```xml
+> <settings>
+>     <servers>
+>       <server>
+>         <id>github</id>
+>         <username>YOUR-GITHUB-USERNAME</username>
+>         <password>YOUR-GITHUB-TOKEN</password>
+>       </server>
+>     </servers>
+> </settings>
+> ```
+
+1. Go to your `pom.xml`.
+2. Add the following repository to your `pom.xml`:
+```xml
+<repositories>
+    <repository>
+        <id>github</id>
+        <url>https://maven.pkg.github.com/ColleBoll/EJGEngine</url>
+    </repository>
+</repositories>
+```
+3. Add the following dependency to your `pom.xml`:
+```xml
+<dependencies>
+    <dependency>
+        <groupId>me.collebol</groupId>
+        <artifactId>ejgengine</artifactId>
+        <version>VERSION-HERE</version>
+    </dependency>
+</dependencies>
+```
+4. Change `VERSION-HERE` to the version of EJGEngine you want to use. For example:<br>
+If you are using Windows: `v0.1.2-windows`<br>
+If you are using macOS: `v0.1.2-macos-x86_64` SEE NOTE!
+> [!NOTE]
+> **x86_64** stands for Intel, if you are using Apple chip change to: `v0.1.2-macos-aarch64`
+
+To get the latest version see [releases](https://github.com/ColleBoll/EJGEngine/releases).
