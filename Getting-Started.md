@@ -52,7 +52,7 @@ There are a lot of ways to create your first game using EJGEngine. But we provid
 5. Make sure that **Language** is set to `Java` and **Build system** set to `Maven`.
 6. By **JDK** you can choose the Java version you have installed.<br>
 
-7. At **Advanced Settings** > **GroupId** you can do `me.<my-name-here>` example `me.collebol`.
+7. At **Advanced Settings** > **GroupId** you can do `me.my-name-here` example `me.collebol`.
 8. Click on **Create**. And you have created your Java project!<br><br>
 
 
@@ -95,8 +95,9 @@ There are a lot of ways to create your first game using EJGEngine. But we provid
 ```
 4. Change `VERSION-HERE` to the version of EJGEngine you want to use. For example:<br>
 If you are using Windows: `v0.1.2-windows`<br>
-If you are using macOS: `v0.1.2-macos-x86_64` SEE NOTE!
+If you are using macOS: `v0.1.2-macos-x86_64` SEE NOTE!<br>
+To get the latest version see [releases](https://github.com/ColleBoll/EJGEngine/releases).
 > [!NOTE]
 > **x86_64** stands for Intel, if you are using Apple chip change to: `v0.1.2-macos-aarch64`
 
-To get the latest version see [releases](https://github.com/ColleBoll/EJGEngine/releases).
+5. Reload Maven. You can do it like: **Right click pom.xml** > **Maven** > **Reload project**
