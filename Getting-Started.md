@@ -105,4 +105,4 @@ There are many ways to create your first game using EJGEngine. This tutorial wil
 6. You have successfully installed EJGEngine to your Java project!<br><br>
 
 ## Next step:
-- [EJGEngine Basics](https://github.com/ColleBoll/EJGEngine/wiki/EJGEngine-Basics)
+- [Starting with EJGEngine](https://github.com/ColleBoll/EJGEngine/wiki/Starting-with-EJGEngine)
