@@ -32,7 +32,7 @@ Download Eclipse [here](https://www.eclipse.org/downloads/packages/).<br><br><br
 
 
 
-# Make your first game - IntelliJ & Maven
+# Create EJGEngine project - IntelliJ & Maven
 There are a lot of ways to create your first game using EJGEngine. But we provide a easy option with maven. This tutorial will only cover the creation of a **Maven** project using **IntelliJ IDEA**.<br>
 
 > [!WARNING]
@@ -93,11 +93,14 @@ There are a lot of ways to create your first game using EJGEngine. But we provid
     </dependency>
 </dependencies>
 ```
-4. Change `VERSION-HERE` to the version of EJGEngine you want to use. For example:<br>
-If you are using Windows: `v0.1.2-windows`<br>
-If you are using macOS: `v0.1.2-macos-x86_64` SEE NOTE!<br>
-To get the latest version see [releases](https://github.com/ColleBoll/EJGEngine/releases).
+4. Change `VERSION-HERE` to the version of EJGEngine you want to use.
 > [!NOTE]
-> **x86_64** stands for Intel, if you are using Apple chip change to: `v0.1.2-macos-aarch64`
+> If you are using Windows: `v0.1.2-windows`.
+> 
+> If you are using macOS: `v0.1.2-macos-x86_64`.<br>
+> **x86_64** stands for Intel, if you are using Apple chip change to: `v0.1.2-macos-aarch64`.
+> 
+> To get the latest version see [releases](https://github.com/ColleBoll/EJGEngine/releases).
+
 
 5. Reload Maven. You can do it like: **Right click pom.xml** > **Maven** > **Reload project**
