@@ -104,3 +104,7 @@ There are a lot of ways to create your first game using EJGEngine. But we provid
 
 
 5. Reload Maven. You can do it like: **Right click pom.xml** > **Maven** > **Reload project**
+6. You have successfully installed EJGEngine to your Java project!<br><br>
+
+## Next step:
+- [EJGEngine Basics](https://github.com/ColleBoll/EJGEngine/wiki/Getting-Started)
