@@ -7,3 +7,6 @@
   - [Create EJGEngine Project](https://github.com/ColleBoll/EJGEngine/wiki/Getting-Started#create-ejgengine-project---intellij--maven)
     - [Create Java Project](https://github.com/ColleBoll/EJGEngine/wiki/Getting-Started#creating-a-java-project)
     - [Add EJGEngine](https://github.com/ColleBoll/EJGEngine/wiki/Getting-Started#adding-ejgengine-to-your-project)
+
+## Tutorials
+- [EJGEngine Basics](https://github.com/ColleBoll/EJGEngine/wiki/EJGEngine-Basics)
