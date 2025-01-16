@@ -15,7 +15,7 @@ Java is a *class-based, object-oriented* programming language. EJGEngine is writ
 To use EJGEngine, you need to install Java version **17** or *higher*. You can download it from the official [Oracle Java download page](https://www.oracle.com/java/technologies/downloads/).<br>
 Make sure to download the correct version for your OS (macOS or Windows).<br><br>
 
-### IDE
+### An Integrated Development Environment (IDE)
 An Integrated Development Environment (IDE) is an application that supports developers in creating software. You need this to edit your Java files.<br>
 There are many IDEs to choose from. We recommend using [IntelliJ IDEA](https://www.jetbrains.com/idea/).<br>
 
