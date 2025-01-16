@@ -9,4 +9,4 @@
     - [Add EJGEngine](https://github.com/ColleBoll/EJGEngine/wiki/Getting-Started#adding-ejgengine-to-your-project)
 
 ## Tutorials
-- [EJGEngine Basics](https://github.com/ColleBoll/EJGEngine/wiki/EJGEngine-Basics)
+- [Starting with EJGEngine](https://github.com/ColleBoll/EJGEngine/wiki/Starting-with-EJGEngine)
