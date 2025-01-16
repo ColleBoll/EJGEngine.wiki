@@ -22,4 +22,4 @@
 ## Contribution
 Contributions to EJGEngine are welcome! Feel free to submit pull requests or report issues on the GitHub repository.
 
-## [Getting started](#getting-started)
+## [Getting started](https://github.com/ColleBoll/EJGEngine/wiki/Getting-Started)
