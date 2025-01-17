@@ -1,6 +1,14 @@
 # EJGEngine
 
-**EJGEngine** is a powerful and flexible game engine written in Java. It is designed to help developers quickly and efficiently build 2D games. The engine uses the Lightweight Java Game Library (LWJGL) for graphics rendering, audio, and other multimedia functionalities.<br>
+**EJGEngine** is an ambitious, in-development game engine written entirely in Java. While still in its early stages, the goal of EJGEngine is to become a powerful and user-friendly platform that enables anyone — from beginners with minimal programming experience to seasoned developers — to create 2D games quickly and efficiently.
+
+The engine is being built on a strong foundation using the **Lightweight Java Game Library** (LWJGL) and **OpenGL** for high-performance, hardware-accelerated graphics rendering. By leveraging these technologies, EJGEngine aims to provide smooth visuals, robust multimedia capabilities, and the flexibility needed for creative game development.
+
+In the future, EJGEngine will feature a clear and well-organized project structure, making it accessible and straightforward to use. A collection of detailed tutorials and guides is planned to help developers of all levels get started and bring their ideas to life. These resources will ensure that even those with little programming experience can confidently build games.
+
+This project is still in active development and is not yet ready for use. However, contributions are welcome! If you’re passionate about game development or enjoy working on open-source projects, we’d love your input. Whether it’s coding, creating documentation, or providing feedback, your help can shape EJGEngine into the accessible, fast, and developer-friendly game engine it’s meant to be.
+
+Stay tuned for updates as we continue to build towards this vision!<br>
 
 > [!CAUTION]
 > EJGEngine is currently in very early development. Features, APIs, and functionalities are subject to change without notice. Use at your own risk, and be prepared for potential breaking changes in future updates.
