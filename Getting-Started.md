@@ -1,7 +1,7 @@
 # Getting Started with EJGEngine
 
 EJGEngine is designed to be used on **Windows** or **macOS** devices. *More platforms may be added soon!*<br>
-Currently, only [Maven](https://maven.apache.org/) is supported for compilation. Gradle support will be added in future updates!<br>
+In this wiki we will only tell how to use EJGEngine with [Maven](https://maven.apache.org/). Gradle is supported (version 0.1.4 >).<br>
 
 > [!CAUTION]
 > The engine is currently in an **early development** state. This means that the whole project structure can change at any time. **BE AWARE!**
@@ -82,7 +82,7 @@ To get the EJGEngine dependency you can download it now via Maven Central. (Prev
 > **x86_64** stands for Intel, if you are using Apple chip change to: `macos-aarch64`.
 
 > [!IMPORTANT]
-> Currently `<classifier></classifier>` has no function. So you could add for example Windows natives macOS, or no classifier at al. This will get a function in future updates. So to be future proof add your OS system.
+> Currently `<classifier></classifier>` has no function. So you could add for example Windows natives on macOS, or no classifier at al. This will get a function in future updates. So to be future proof add your OS system.
 
 4. To download the documentation within the code add the following dependency:
 ```xml
