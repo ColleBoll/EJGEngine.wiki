@@ -55,51 +55,46 @@ There are many ways to create your first game using EJGEngine. This tutorial wil
 8. Click on **Create**. You have now created your Java project!<br><br>
 
 ### Adding EJGEngine to Your Project
-
-> [!WARNING]
-> EJGEngine is currently in development. Dependencies are only available through GitHub Packages, and you will need a Personal Access Token (PAT) to use them. For more information on how to set up and use a PAT, please refer to the [Setup PAT](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry#authenticating-to-github-packages).<br>
-> Add your GitHub token to your `settings.xml` in your `~/.m2/` folder:
-> ```xml
-> <settings>
->     <servers>
->       <server>
->         <id>github</id>
->         <username>YOUR-GITHUB-USERNAME</username>
->         <password>YOUR-GITHUB-TOKEN</password>
->       </server>
->     </servers>
-> </settings>
-> ```
+To get the EJGEngine dependency you can download it now via Maven Central. (Previously only via GitHub packages).
 
 1. Go to your `pom.xml`.
 2. Add the following repository to your `pom.xml`:
-```xml
-<repositories>
-    <repository>
-        <id>github</id>
-        <url>https://maven.pkg.github.com/ColleBoll/EJGEngine</url>
-    </repository>
-</repositories>
-```
-3. Add the following dependency to your `pom.xml`:
+> [!NOTE]
+> You can search through different versions [here](https://central.sonatype.com/artifact/org.collebol/EJGEngine)
+> Change `VERSION-HERE` to your preferred version. Like `v0.1.4`.
+
 ```xml
 <dependencies>
     <dependency>
-        <groupId>me.collebol</groupId>
-        <artifactId>ejgengine</artifactId>
+        <groupId>org.collebol</groupId>
+        <artifactId>EJGEngine</artifactId>
         <version>VERSION-HERE</version>
+        <classifier>OPERATING-SYSTEM</classifier>
     </dependency>
 </dependencies>
 ```
-4. Change `VERSION-HERE` to the version of EJGEngine you want to use.
-> [!NOTE]
-> If you are using Windows: `v0.1.2-windows`.
-> 
-> If you are using macOS: `v0.1.2-macos-x86_64`.<br>
-> **x86_64** stands for Intel, if you are using Apple chip change to: `v0.1.2-macos-aarch64`.
-> 
-> To get the latest version see [releases](https://github.com/ColleBoll/EJGEngine/releases).
 
+3. Change `OPERATING-SYSTEM` to the native of EJGEngine you want to use.
+> [!NOTE]
+> If you are using Windows: `windows`.
+> 
+> If you are using macOS: `macos-x86_64`.<br>
+> **x86_64** stands for Intel, if you are using Apple chip change to: `macos-aarch64`.
+
+> [!IMPORTANT]
+> Currently `<classifier></classifier>` has no function. So you could add for example Windows natives macOS, or no classifier at al. This will get a function in future updates. So to be future proof add your OS system.
+
+4. To download the documentation within the code add the following dependency:
+```xml
+<dependencies>
+    <dependency>
+        <groupId>org.collebol</groupId>
+        <artifactId>EJGEngine</artifactId>
+        <version>VERSION-HERE</version>
+        <classifier>javadoc</classifier>
+    </dependency>
+</dependencies>
+```
 
 5. Reload Maven.
 - **Right-click** `pom.xml` > **Maven** > **Reload project**
