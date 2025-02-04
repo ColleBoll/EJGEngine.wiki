@@ -63,4 +63,7 @@ This will run the `main()` method in your Main class. Because called the `start(
 
 If you are running your application the following window will appear:<br>
 <img width="500" alt="screen test panel" src="https://github.com/user-attachments/assets/fdd0eea4-415a-4b05-a324-969704775b8c" /><br>
-You have added EJGEngine correctly!
+You have added EJGEngine correctly!<br>
+
+## Next step:
+- [Create your own Panel](https://github.com/ColleBoll/EJGEngine/wiki/Panels)
