@@ -22,7 +22,7 @@ Import the EJGEngine class.
 3. **Implement methods:**<br>
 Now the line where you have extended EJGEngine is red underlined.<br>
 You have to implement the methods in de EJGEngine class.
-- **Hold your mouse above the red line** > **Click: implement methods** > **Select everithing** > **Click: OK**
+- **Hold your mouse above the red line** > **Click: implement methods** > **Select everything** > **Click: OK**
 
 4. **Create a main() method:**<br>
 The `main()` method holds the code that will be executed when running your application.<br>
