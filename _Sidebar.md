@@ -8,5 +8,6 @@
     - [Create Java Project](https://github.com/ColleBoll/EJGEngine/wiki/Getting-Started#creating-a-java-project)
     - [Add EJGEngine](https://github.com/ColleBoll/EJGEngine/wiki/Getting-Started#adding-ejgengine-to-your-project)
 
-## Tutorials
+## Guides
 - [Starting with EJGEngine](https://github.com/ColleBoll/EJGEngine/wiki/Starting-with-EJGEngine)
+- [Panels](https://github.com/ColleBoll/EJGEngine/wiki/Panels)
