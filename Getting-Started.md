@@ -19,8 +19,8 @@ Make sure to download the correct version for your OS (macOS or Windows).<br>
 > Read the [Oracle No-Fee Terms and Conditions](https://www.oracle.com/downloads/licenses/no-fee-license.html).<br>
 > You should be okay using OracleJDK (Oracle Java Development Kit) for personal use.<br>
 > If you want to make a commercial game consider downloading [OpenJDK](https://openjdk.org) or buy a Oracle JDK license.
-
 <br>
+
 ### Integrated Development Environment (IDE)
 An Integrated Development Environment (IDE) is an application that supports developers in creating software. You need this to edit your Java files.<br>
 There are many IDEs to choose from. We recommend using [IntelliJ IDEA](https://www.jetbrains.com/idea/).<br>
