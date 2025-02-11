@@ -75,22 +75,11 @@ To get the EJGEngine dependency you can download it now via Maven Central. (Prev
         <groupId>org.collebol</groupId>
         <artifactId>EJGEngine</artifactId>
         <version>VERSION-HERE</version>
-        <classifier>OPERATING-SYSTEM</classifier>
     </dependency>
 </dependencies>
 ```
 
-3. Change `OPERATING-SYSTEM` to the native of EJGEngine you want to use.
-> [!NOTE]
-> If you are using Windows: `windows`.
-> 
-> If you are using macOS: `macos-x86_64`.<br>
-> **x86_64** stands for Intel, if you are using Apple chip change to: `macos-aarch64`.
-
-> [!IMPORTANT]
-> Currently `<classifier></classifier>` has no function. So you could add for example Windows natives on macOS, or no classifier at al. This will get a function in future updates. So to be future proof add your OS system.
-
-4. To download the documentation within the code add the following dependency:
+3. To download the documentation within the code add the following dependency:
 ```xml
 <dependencies>
     <dependency>
@@ -102,9 +91,9 @@ To get the EJGEngine dependency you can download it now via Maven Central. (Prev
 </dependencies>
 ```
 
-5. Reload Maven.
+4. Reload Maven.
 - **Right-click** `pom.xml` > **Maven** > **Reload project**
-6. You have successfully installed EJGEngine to your Java project!<br><br>
+5. You have successfully installed EJGEngine to your Java project!<br><br>
 
 ## Next step:
 - [Starting with EJGEngine](https://github.com/ColleBoll/EJGEngine/wiki/Starting-with-EJGEngine)
