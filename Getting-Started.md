@@ -1,6 +1,6 @@
 # Getting Started with EJGEngine
 
-EJGEngine is designed to be used on **Windows** or **macOS** devices. *More platforms may be added soon!*<br>
+EJGEngine is designed to be used on **Windows**, **MacOS** or **Linux** devices. *More platforms may be added soon!*<br>
 In this wiki we will only tell how to use EJGEngine with [Maven](https://maven.apache.org/). Gradle is supported (version 0.1.4 >).<br>
 
 > [!CAUTION]
