@@ -19,13 +19,15 @@ Stay tuned for updates as we continue to build towards this vision!<br>
 - **Simple API**: Intuitive and user-friendly API for rapid development.
 - **Advanced rendering**: Supports OpenGL for high-quality graphics rendering.
 - **Audio support**: Built-in support for OpenAL for audio processing.
+- **Physics**: Build in physics-manager.
 
 ## Supported versions
-|Version             |OS     |Description
-|--------------------|-------|-----------
-|[version]-windows      |Windows|For windows devices using x64 (Intel or AMD)
-|[version]-macos-x86_64 |macOS  |For Mac devices with a Intel chip
-|[version]-macos-aarch64|macOS  |For Mac devices with a Apple M chip
+|Version             |OS-family|Description
+|--------------------|---------|-----------
+|windows             |Windows  |For windows devices using x64 (Intel or AMD)
+|macos-x86_64        |MacOS    |For Mac devices with a Intel chip
+|macos-aarch64       |MacOS    |For Mac devices with a Apple M chip
+|linux               |Unix     |For Unix based operating systems (linux).
 
 ## Contribution
 Contributions to EJGEngine are welcome! Feel free to submit pull requests or report issues on the GitHub repository.
