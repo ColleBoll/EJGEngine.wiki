@@ -11,3 +11,4 @@
 ## Guides
 - [Starting with EJGEngine](https://github.com/ColleBoll/EJGEngine/wiki/Starting-with-EJGEngine)
 - [Panels](https://github.com/ColleBoll/EJGEngine/wiki/Panels)
+- [Texture and Display](https://github.com/ColleBoll/EJGEngine/wiki/Texture-and-display)
