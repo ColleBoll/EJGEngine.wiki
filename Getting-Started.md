@@ -12,7 +12,7 @@ In this wiki we will only tell how to use EJGEngine with [Maven](https://maven.a
 
 ### Java
 Java is a *class-based, object-oriented* programming language. EJGEngine is written in Java, so you will also write your code in Java.<br>
-To use EJGEngine, you need to install Java version **17** or *higher*. You can download it from the official [Oracle Java download page](https://www.oracle.com/java/technologies/downloads/).<br>
+To use EJGEngine, you need to install Java version **25** or *higher*. You can download it from the official [Oracle Java download page](https://www.oracle.com/java/technologies/downloads/).<br>
 Make sure to download the correct version for your OS (macOS or Windows).<br>
 
 > [!NOTE]
@@ -44,7 +44,7 @@ There are many ways to create your first game using EJGEngine. This tutorial wil
 > [!WARNING]
 > Make sure that you have installed Java correctly.<br>
 > Open **Terminal** and type `java -version`.<br>
-> If the output is: Java version 17 or higher, you are good to go!
+> If the output is: Java version 25 or higher, you are good to go!
 
 <br>
 
