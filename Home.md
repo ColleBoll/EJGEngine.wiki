@@ -1,6 +1,6 @@
 # EJGEngine
 
-**EJGEngine** is an ambitious, in-development game engine written entirely in Java. While still in its early stages, the goal of EJGEngine is to become a powerful and user-friendly platform that enables anyone — from beginners with minimal programming experience to seasoned developers — to create 2D games quickly and efficiently.
+**EJGEngine** is an ambitious, in-development game engine written entirely in Java. While still in its early stages, the goal of EJGEngine is to become a powerful and user-friendly platform that enables anyone from beginners with minimal programming experience, to seasoned developers, to create 2D games quickly and efficiently.
 
 The engine is being built on a strong foundation using the **Lightweight Java Game Library** (LWJGL) and **OpenGL** for high-performance, hardware-accelerated graphics rendering. By leveraging these technologies, EJGEngine aims to provide smooth visuals, robust multimedia capabilities, and the flexibility needed for creative game development.
 
